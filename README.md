@@ -1,3 +1,7 @@
+> [!WARNING]
+> This repository has been moved to [codeberg.org/nils-soderman/vscode-batch-runner](https://codeberg.org/nils-soderman/vscode-batch-runner)
+
+
 # Batch Runner
 
 Quickly run batch *(.bat / .cmd)* files in the VS Code terminal:
@@ -42,7 +46,7 @@ Ways to run the batch file with arguments:
 
 Ways to run the batch file with administrator privileges:
 
-* Command: *"Batch Runner: Run as Administrator"* (`batch-runner.execBatchFileAsAdmin`)
+* Command: *"Batch Runner: Run as Administrator"* (`batch-runner.execBatchFileAdmin`)
 * Holding down <kbd>Alt</kbd> when right clicking a file in the explorer will provide you with the option to run the batch file as administrator.
 * By clicking the dropdown arrow next to the run button and selecting *"Run as Administrator"*
 
@@ -50,7 +54,4 @@ Ways to run the batch file with administrator privileges:
 
 # Feedback, Bugs or Requests
 
-If you have any questions, feature requests or run into any bugs, don't hesitate to get in contact with me:
-
-[Report an issue](https://github.com/nils-soderman/vscode-batch-runner/issues "Report a bug on the GitHub repository")<br>
-[Personal Website](https://nilssoderman.com)<br>
+If you have any questions, feature requests or run into any bugs, please [open an issue](https://codeberg.org/nils-soderman/vscode-batch-runner/issues).
